@@ -11,7 +11,7 @@ A web scraper that extracts the tree structure and content from the NSW Parliame
 
 1. Clone or navigate to the project directory:
 ```bash
-cd /home/andrean/Documents/Projects/burkittanalytics\ techincal\ task
+git clone https://github.com/imandreans/Parliament-NSW-Hansard-Scraper.git
 ```
 
 2. Install dependencies using UV:
