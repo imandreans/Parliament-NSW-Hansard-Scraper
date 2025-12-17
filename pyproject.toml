@@ -1,0 +1,12 @@
+[project]
+name = "burkittanalytics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "requests>=2.32.5",
+    "selenium>=4.38.0",
+    "webdriver-manager>=4.0.2",
+]
